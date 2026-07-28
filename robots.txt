@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://VipinBhardwaj-07.github.io/VipinBhardwaj-portfolio/sitemap.xml
