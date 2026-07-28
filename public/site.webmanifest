@@ -1,0 +1,12 @@
+{
+  "name": "Vipin Bhardwaj — Data Analytics & AI Engineer",
+  "short_name": "Vipin Bhardwaj",
+  "description": "Portfolio of Vipin Bhardwaj — B.Tech CSE (AI) student specializing in data analytics and applied machine learning.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F2F4F3",
+  "theme_color": "#12203D",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
