@@ -1,116 +1,85 @@
-# Vipin Bhardwaj — Portfolio (React + Tailwind + Framer Motion)
+<div align="center">
 
-A React rebuild of the portfolio, structured as a real project instead of one HTML file:
-component-per-section, one central data file for all content, Tailwind for styling, and
-Framer Motion for the animations (including a signature "raw data → trend line" hero
-illustration).
+# Vipin Bhardwaj · Developer Portfolio
 
-## 1. Project structure
+A responsive portfolio showcasing software engineering, AI/ML and data analytics projects.
 
-```
-vipin-portfolio/
-├── index.html
-├── package.json
-├── vite.config.js
-├── tailwind.config.js
-├── postcss.config.js
-├── public/                  ← put your image + resume assets here (see step 2)
-└── src/
-    ├── main.jsx
-    ├── App.jsx
-    ├── index.css
-    ├── data/
-    │   └── portfolioData.js ← EDIT THIS to change any text/facts on the site
-    └── components/
-        ├── Navbar.jsx
-        ├── Hero.jsx
-        ├── DataSignature.jsx   (the animated hero illustration)
-        ├── About.jsx
-        ├── Skills.jsx
-        ├── Projects.jsx
-        ├── Experience.jsx      (certificate ledger + lightbox)
-        ├── Contact.jsx
-        ├── Footer.jsx
-        └── AIAssistant.jsx     (rule-based FAQ chat widget, no API key)
-```
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-06B6D4?logo=tailwindcss&logoColor=white)
 
-## 2. Move your existing assets into `public/`
+[Live portfolio](https://vipin-07.github.io/Vipin-portfolio/) · [GitHub profile](https://github.com/Vipin-07) · [Download source ZIP](https://github.com/Vipin-07/Vipin-portfolio/archive/refs/heads/main.zip)
 
-You already have these files sitting in the root of your GitHub repo. Move (don't
-duplicate) them into this project's `public/` folder — Vite serves anything in `public/`
-directly from the site root, so the paths already referenced in `src/data/portfolioData.js`
-(e.g. `/profile.png`, `/resume.pdf`) will just work:
+</div>
 
-```
-public/
-├── profile.png
-├── algoverse.png
-├── cnn-image-classification.png
-├── ibm-internship.png
-├── nasscom-genai.png
-├── infosys-cloude.png
-├── tcs-ion-ai.png
-├── guvi-python.png
-├── simplelearner-dsa.png
-├── network-bulls.jpeg
-└── resume.pdf
-```
+## Highlights
 
-## 3. Install & run locally
+- Mobile-friendly React interface with light and dark themes.
+- Project case studies with real source links and live demos where available.
+- Skills, experience, certificates (including IBM SkillsBuild Data Analytics with AI, 17 Aug–30 Sep 2026), contact links and downloadable résumé.
+- Rule-based FAQ assistant; no API key or external AI service required.
+- Shared components and centralized content for straightforward editing.
+
+## Featured projects
+
+| Project | Focus |
+| --- | --- |
+| [AlgoVerse](https://github.com/Vipin-07/AlgoVerse) | Interactive DSA learning with courses and quiz feedback |
+| [Aria](https://github.com/Vipin-07/ai-voice-sales-bot) | Bilingual voice and text assistant prototype |
+| [Supermarket Sales Analysis](https://github.com/Vipin-07/Supermarket-Sales-Analysis) | Analysis and segmentation using synthetic sales data |
+| [CNN Image Classification](https://github.com/Vipin-07/CNN-Image-Classification) | Cat/dog classification and CNN learning curves |
+
+## Run locally
+
+Requires Node.js 20+ and npm.
+
+1. Clone the repository or extract the downloaded ZIP.
+2. Open the folder and run:
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-Open the local URL it prints (usually `http://localhost:5173`).
+Open the local URL printed by Vite. The site does not require credentials to run.
 
-## 4. Edit your content in one place
+## Project structure
 
-Don't hunt through components to change facts — everything (name, links, skills,
-project descriptions, certifications, FAQ answers) lives in:
-
+```text
+Vipin-portfolio/
+├── .github/workflows/  Build verification
+├── public/             Profile assets, résumé and project diagrams
+├── scripts/            Compiled-site checks
+├── src/
+│   ├── components/     Reusable sections and interface elements
+│   ├── data/           Profile and project content
+│   ├── hooks/          Interactive motion hooks
+│   ├── lib/            Base-path helper
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
 ```
-src/data/portfolioData.js
-```
 
-Two things flagged as TODOs in that file:
-- Confirm the LinkedIn URL is correct.
-- Double-check each certificate title/issuer in the `experience` array against the
-  actual certificate image, since a few were inferred from filenames.
+The central file `src/data/portfolioData.js` holds profile details, skills, projects and experience. Replace it with your own facts and assets when customizing a fork.
 
-## 5. Deploy to GitHub Pages
-
-This repo is already set up for it.
+## Build and verify
 
 ```bash
-npm install --save-dev gh-pages   # already in package.json devDependencies
-npm run build
-npm run deploy
+npm run check
 ```
 
-Then in your GitHub repo settings → Pages, set the source to the `gh-pages` branch.
-Your site will be live at:
+This compiles the production site and checks the GitHub Pages base path, JS/CSS bundles, project assets and source links.
 
-```
-https://VipinBhardwaj-07.github.io/VipinBhardwaj-portfolio/
-```
+`vite.config.js` uses `/Vipin-portfolio/` for the existing GitHub Pages project site. Change the base when deploying a fork at a different repository path.
 
-`vite.config.js` already sets `base: '/VipinBhardwaj-portfolio/'` to match that URL. If
-you rename the repo or use a custom domain, update `base` accordingly (use `base: '/'`
-for a custom domain or a `username.github.io` root repo).
+## Deployment
 
-## 6. What changed from the old single-file version
+The existing public portfolio is served through GitHub Pages. Build output is in `dist/`; deploy that directory to the appropriate Pages publishing branch or your own static host. The original project can be forked and edited without modifying Vipin's repository.
 
-- Split into components so each section (Hero, About, Skills, Projects, Experience,
-  Contact) is independently readable and editable.
-- Centralized all copy/data in one file instead of scattered across HTML.
-- Replaced the dark "terminal + neon green" look with a lighter, data-analytics-themed
-  design (graph-paper background, editorial serif headline, IBM Plex for body/data,
-  amber + teal accents) — closer to your actual resume focus.
-- The hero's signature animation is a literal illustration of "turning raw datasets into
-  decisions": scattered points settle, then a trend line draws itself.
-- Certificates now open in a proper modal/lightbox from a "ledger" table instead of a
-  git-log metaphor.
-- The FAQ chat widget is still fully rule-based (no external API, no key, works
-  immediately on GitHub Pages) — logic lives in `faq` inside `portfolioData.js`.
+## Author
+
+**Vipin Bhardwaj** · B.Tech CSE (AI), Class of 2028  
+[GitHub](https://github.com/Vipin-07) · [LinkedIn](https://www.linkedin.com/in/vipin-bhardwaj-55a5a93a9/)

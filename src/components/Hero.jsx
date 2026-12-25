@@ -142,11 +142,11 @@ export default function Hero() {
         className="max-w-wrap mx-auto px-6 md:px-8 mt-16 pt-8 border-t border-paperline"
       >
         <div className="flex flex-wrap items-center gap-x-10 gap-y-4 font-mono text-[12.5px] text-inkdim">
-          <span className="text-ink font-medium">95% CNN validation accuracy</span>
+          <span className="text-ink font-medium">1,000 synthetic sales records analyzed</span>
           <span className="w-1 h-1 rounded-full bg-paperline hidden sm:block" />
-          <span>7 industry certifications</span>
+          <span>8 credentials and programmes</span>
           <span className="w-1 h-1 rounded-full bg-paperline hidden sm:block" />
-          <span>4 shipped projects</span>
+          <span>4 public projects showcased</span>
           <span className="w-1 h-1 rounded-full bg-paperline hidden sm:block" />
           <span className="text-teal">AlgoVerse — live on Vercel</span>
         </div>

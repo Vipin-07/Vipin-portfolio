@@ -20,11 +20,10 @@ export default function Projects() {
         >
           <Kicker>Projects</Kicker>
           <h2 className="font-display text-3xl md:text-4xl font-semibold text-ink mb-4 max-w-xl">
-            Work that shipped, not just tutorials finished.
+            Selected projects, with code you can explore.
           </h2>
           <p className="text-inkdim text-[15px] mb-14 max-w-lg">
-            Four projects, picked to show range across the data pipeline — from cleaning and EDA to
-            modeling, visualization, and applied research. Open a case study for the full
+            Four public projects across learning tools, AI interfaces, data analysis and computer vision. Open a case study for the full
             problem → approach → result breakdown.
           </p>
         </motion.div>
@@ -107,7 +106,7 @@ export default function Projects() {
                       </a>
                     )}
                     <a
-                      href={profile.github}
+                      href={p.repoUrl || profile.github}
                       target="_blank"
                       rel="noreferrer"
                       className="inline-flex items-center gap-1.5 font-mono text-[13px] text-inkdim hover:text-teal transition-colors"
@@ -185,7 +184,7 @@ export default function Projects() {
                   </a>
                 )}
                 <a
-                  href={profile.github}
+                  href={active.repoUrl || profile.github}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1.5 font-mono text-[13px] text-navy hover:text-amber transition-colors"

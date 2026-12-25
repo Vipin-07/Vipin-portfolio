@@ -59,8 +59,7 @@ export default function About() {
 
             <p className="text-inkdim text-[15.5px] leading-relaxed mb-5">
               Outside of coursework, I designed and built <strong className="text-ink">AlgoVerse</strong>
-              {' '}end to end — landing page, course catalog, a step-execution algorithm visualizer, a
-              pricing flow, and an in-product AI assistant ("Vera") — and deployed it live rather than
+              {' '}end to end — landing page, course catalog, interactive lessons, practice and quizzes, and an optional AI assistant ("Vera") — and deployed it live rather than
               leaving it as a local exercise.{' '}
               <a href={profile.algoverse} target="_blank" rel="noreferrer" className="text-teal hover:text-amber underline underline-offset-2">
                 See it running →
@@ -69,15 +68,15 @@ export default function About() {
 
             <p className="text-inkdim text-[15.5px] leading-relaxed mb-5">
               I recently completed a <strong className="text-ink">Web Development internship at Codomax
-              Digital Solutions</strong> (remote, 19 Jul – 3 Aug 2026), working through structured
+              Digital Solutions</strong> (remote, July 2026), working through structured
               front-end and back-end task sheets — my first exposure to shipping inside an external
               team's workflow rather than a solo project.
             </p>
 
             <p className="text-inkdim text-[15.5px] leading-relaxed">
-              I'm most interested in <strong className="text-ink">data analytics roles</strong> —
+              I'm most interested in <strong className="text-ink">software engineering, AI/ML and data analytics roles</strong> —
               applying statistical validation and clean data pipelines toward evidence-based
-              decision-making, ideally in public-sector or policy-adjacent data work. Alongside that,
+              decision-making, and practical products. Alongside that,
               I keep adding industry certifications (IBM, TCS, Infosys, NASSCOM, GUVI, SimpliLearn) and
               contributing to AlgoVerse.
             </p>
