@@ -79,7 +79,7 @@ export default function Experience() {
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
-              className="max-w-2xl w-full"
+              className="max-w-2xl w-full max-h-[92vh] overflow-y-auto"
               onClick={(e) => e.stopPropagation()}
             >
               <div className="flex justify-end mb-3">
@@ -90,7 +90,7 @@ export default function Experience() {
                   close <X size={16} />
                 </button>
               </div>
-              <img src={asset(active.image)} alt={active.title} className="w-full rounded-xl border border-white/10" />
+              <img src={asset(active.image)} alt={active.title} className="w-full max-h-[72vh] object-contain rounded-xl border border-white/10" />
               <p className="text-center font-mono text-[13px] text-white/70 mt-4">
                 {active.title} — {active.issuer}
               </p>

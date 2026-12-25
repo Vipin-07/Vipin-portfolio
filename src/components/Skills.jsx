@@ -40,7 +40,7 @@ export default function Skills() {
             The toolkit behind the pipeline.
           </h2>
           <p className="text-inkdim text-[15px] mb-14 max-w-lg">
-            Not just a tag list — each group is grounded in something I actually shipped, linked
+            A toolkit shaped by coursework, internships and practical projects, linked
             below.
           </p>
         </motion.div>

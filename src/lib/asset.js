@@ -5,6 +5,6 @@
 // image at the wrong place entirely, which is why it silently 404s.
 export function asset(path) {
   const clean = path.replace(/^\//, '')
-  const base = import.meta.env.BASE_URL // e.g. "/" in dev, "/VipinBhardwaj-portfolio/" in prod
+  const base = import.meta.env.BASE_URL // e.g. "/" in dev, "/Vipin-portfolio/" in prod
   return `${base}${clean}`
 }
