@@ -79,6 +79,14 @@ This compiles the production site and checks the GitHub Pages base path, JS/CSS 
 
 The existing public portfolio is served through GitHub Pages. Build output is in `dist/`; deploy that directory to the appropriate Pages publishing branch or your own static host. The original project can be forked and edited without modifying Vipin's repository.
 
+## Contribute
+
+Try the live site on a mobile device and suggest accessible navigation or layout improvements.
+
+[Contribution guide](CONTRIBUTING.md) · [Open issues](https://github.com/Vipin-07/Vipin-portfolio/issues)
+
+If this project has been useful to you, consider starring it on GitHub. Feedback and thoughtful contributions are welcome.
+
 ## Author
 
 **Vipin Bhardwaj** · B.Tech CSE (AI), Class of 2028  
