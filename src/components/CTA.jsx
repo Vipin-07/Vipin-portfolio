@@ -31,7 +31,7 @@ export default function CTA() {
               {profile.status}
             </div>
             <h2 className="font-display text-3xl md:text-[42px] font-semibold text-white max-w-2xl mx-auto leading-tight">
-              Have an idea worth building? Let’s talk.
+              Have a data problem worth solving? Let's talk.
             </h2>
             <p className="text-white/60 text-[15.5px] max-w-md mx-auto mt-5">
               Whether it's a Data Analytics, AI/ML, or Software Engineering internship — I reply

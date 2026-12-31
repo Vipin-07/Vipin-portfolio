@@ -26,12 +26,11 @@ export const profile = {
 }
 
 export const summary =
-  "Computer Science (AI) undergraduate building practical software across data analytics, machine learning and web development. My work spans a role-based Campus ERP, an interactive DSA platform, a bilingual voice-assistant prototype, synthetic-data sales analysis and a CNN experiment. I am strengthening Python, Java, JavaScript and SQL while seeking an internship."
+  "Computer Science (AI) undergraduate building practical software across data analytics, machine learning and web development. My public projects include a DSA learning platform, a voice-assistant prototype, a synthetic-data sales analysis and an image classifier. I am strengthening Python, Java, JavaScript and SQL fundamentals while seeking an internship."
 
 export const currentlyList = [
   { icon: 'grad', text: 'Studying B.Tech CSE (AI) at Sanskaram University' },
   { icon: 'laptop', text: 'Completed a Web Development internship at Codomax Digital Solutions' },
-  { icon: 'laptop', text: 'Developed Campus ERP for university evaluation, with student, faculty and admin workspaces' },
   { icon: 'rocket', text: 'Building & maintaining AlgoVerse, live on Vercel' },
   { icon: 'award', text: 'Completed the IBM SkillsBuild Data Analytics with AI Internship (Aug–Sep 2026)' },
   { icon: 'target', text: 'Actively seeking Data Analytics, AI/ML, and Software Engineering internships' },
@@ -40,7 +39,7 @@ export const currentlyList = [
 export const stats = [
   { value: 1000, suffix: '', label: 'synthetic sales records analyzed' },
   { value: 8, suffix: '', label: 'credentials and programmes' },
-  { value: 5, suffix: '', label: 'featured projects' },
+  { value: 4, suffix: '', label: 'public projects showcased' },
   { value: 2028, suffix: '', label: 'expected graduation' },
 ]
 
@@ -94,11 +93,6 @@ export const skillGroups = [
     ],
   },
   {
-    title: 'Full-stack & Cloud',
-    blurb: 'Applied in Campus ERP: role-based academic workflows, a Java backend, relational database and cloud deployment.',
-    items: [{ name: 'Java', icon: 'oop' }, { name: 'Spring Boot', icon: 'server' }, { name: 'React', icon: 'react' }, { name: 'PostgreSQL', icon: 'sql' }, { name: 'REST APIs', icon: 'network' }, { name: 'Docker', icon: 'box' }, { name: 'Role-based access', icon: 'clean' }],
-  },
-  {
     title: 'Web & Product',
     blurb: 'Built and shipped through AlgoVerse (live on Vercel) and the Codomax Digital Solutions internship.',
     items: [
@@ -118,7 +112,7 @@ export const projects = [
     id: 'algoverse', flag: 'full-stack · learning', title: 'AlgoVerse',
     subtitle: 'Interactive data structures and algorithms',
     tagline: 'Learn, practice, and check understanding in one place.',
-    image: 'projects/algoverse-showcase.svg',
+    image: 'projects/algoverse.svg',
     repoUrl: 'https://github.com/Vipin-07/AlgoVerse',
     liveUrl: 'https://algoverseweb.xyz/',
     description: 'A multi-page DSA learning platform with core, graph and dynamic programming lessons, structured exercises, quizzes and optional AI study assistance.',
@@ -133,7 +127,7 @@ export const projects = [
     id: 'aria', flag: 'AI · browser prototype', title: 'Aria — AI Voice Sales Bot',
     subtitle: 'Bilingual voice and text interaction',
     tagline: 'A sales-assistant prototype with a text fallback.',
-    image: 'projects/aria-showcase.svg',
+    image: 'projects/aria.svg',
     repoUrl: 'https://github.com/Vipin-07/ai-voice-sales-bot',
     liveUrl: 'https://ai-voice-sales-bot-mu.vercel.app/',
     description: 'A JavaScript prototype supporting English and Hindi conversations, transcripts, call summaries and browser-local history.',
@@ -148,7 +142,7 @@ export const projects = [
     id: 'sales', flag: 'data analytics · IBM SkillsBuild', title: 'Supermarket Sales Analysis',
     subtitle: 'Exploratory analysis and invoice-level segmentation',
     tagline: 'A reproducible analytics workflow on synthetic sales data.',
-    image: 'projects/sales-showcase.svg',
+    image: 'projects/sales.svg',
     repoUrl: 'https://github.com/Vipin-07/Supermarket-Sales-Analysis',
     description: 'Clean and analyze 1,000 synthetic transactions with Python, visualize sales trends and group transactions using K-means.',
     problem: 'A business dataset is only useful after its structure, values and assumptions are understood.',
@@ -162,7 +156,7 @@ export const projects = [
     id: 'cnn', flag: 'computer vision · experiment', title: 'Cat vs Dog Classifier',
     subtitle: 'Convolutional neural network workflow',
     tagline: 'Practice preprocessing, training and image prediction.',
-    image: 'projects/cnn-showcase.svg',
+    image: 'projects/cnn.svg',
     repoUrl: 'https://github.com/Vipin-07/CNN-Image-Classification',
     description: 'A TensorFlow/Keras binary image-classification experiment with preprocessing, CNN training, predictions and accuracy/loss visualization.',
     problem: 'Image classification requires consistent preprocessing and careful model evaluation.',
@@ -267,7 +261,6 @@ export const achievements = []
 // Rule-based FAQ assistant — no external API key needed, works the moment
 // this is deployed to GitHub Pages.
 export const faq = [
-  { k: ['erp', 'gate pass', 'campus'], a: 'Campus ERP is a private full-stack academic-management project for Sanskaram University evaluation. It includes role-based student, faculty and admin workspaces, academic modules and HOD gate-pass approvals. See the featured project for an illustrative workflow preview; contact Vipin for a walkthrough.' },
   { k: ['skill', 'stack', 'tech', 'language', 'tool'], a: "Vipin's core stack: Python (Pandas, NumPy, Matplotlib), SQL, TensorFlow/Keras, and statistical analysis for EDA and model evaluation. Full breakdown in the Skills section." },
   { k: ['cnn', 'classifier', 'cat vs dog', 'computer vision', 'vision', 'accuracy'], a: 'The CNN project includes preprocessing, TensorFlow/Keras training, saved curves and custom-image prediction, with a verified synthetic smoke test. Real cat/dog accuracy is not claimed without an independent test set.' },
   { k: ['algoverse'], a: 'AlgoVerse is a live DSA learning prototype at https://algoverseweb.xyz/ with course lessons, exercises, quizzes and optional study assistance.' },

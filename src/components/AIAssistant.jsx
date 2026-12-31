@@ -53,9 +53,9 @@ export default function AIAssistant() {
       <button
         onClick={() => setOpen((o) => !o)}
         aria-label="Ask about Vipin"
-        className="faq-open-button"
+        className="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-navy text-white shadow-[0_12px_30px_-8px_rgba(18,32,61,0.5)] flex items-center justify-center hover:scale-105 transition-transform"
       >
-        <Bot size={18} /> Ask about my work
+        <Bot size={24} />
       </button>
 
       <AnimatePresence>
@@ -65,7 +65,7 @@ export default function AIAssistant() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.96 }}
             transition={{ duration: 0.2 }}
-            className="fixed bottom-6 right-6 z-50 w-[340px] max-w-[calc(100vw-2.5rem)] h-[440px] max-h-[calc(100vh-9rem)] glass rounded-2xl shadow-2xl flex flex-col overflow-hidden"
+            className="fixed bottom-24 right-6 z-40 w-[340px] max-w-[calc(100vw-2.5rem)] h-[440px] max-h-[calc(100vh-9rem)] glass rounded-2xl shadow-2xl flex flex-col overflow-hidden"
           >
             <div className="flex items-center gap-3 px-5 py-4 border-b border-paperline bg-paper">
               <span className="w-2 h-2 rounded-full bg-teal" />
@@ -73,7 +73,7 @@ export default function AIAssistant() {
                 <div className="font-mono text-[13px] font-medium text-ink">Ask about Vipin</div>
                 <div className="font-mono text-[10.5px] text-inkdim">Instant answers · no API key needed</div>
               </div>
-              <button onClick={() => setOpen(false)} aria-label="Close portfolio FAQ" className="text-inkdim hover:text-ink">
+              <button onClick={() => setOpen(false)} className="text-inkdim hover:text-ink">
                 <X size={16} />
               </button>
             </div>
