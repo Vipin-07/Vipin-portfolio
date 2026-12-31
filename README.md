@@ -2,7 +2,7 @@
 
 # Vipin Bhardwaj · Developer Portfolio
 
-A cinematic, responsive developer portfolio showcasing full-stack engineering, AI/ML and data analytics projects.
+A clean, professional and responsive developer portfolio showcasing full-stack engineering, AI/ML and data analytics projects.
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
@@ -14,13 +14,12 @@ A cinematic, responsive developer portfolio showcasing full-stack engineering, A
 
 ## Highlights
 
-- Bespoke extruded 3D VB monogram with real-time lighting, cursor-responsive movement and a lightweight fallback.
-- Cinematic one-time entrance and full-screen editorial hero, with reduced-motion support.
-- Depth cards and light/dark themes.
-- Custom illustrated project artwork in a filterable, multi-card 3D project gallery; featured work appears before the personal bio.
+- Clean, accessible, light-first design with an optional dark theme.
+- Direct, professional introduction, compact navigation and clear contact links.
+- Custom illustrated project artwork in a filterable, multi-card project gallery; featured work appears before the personal bio.
 - Expandable four-layer ERP architecture walkthrough (client, access, backend and database).
 - Interactive Campus ERP workflow preview: switch between student, faculty and administration workspaces without accessing live academic data.
-- Reduced-motion support and offscreen animation pausing for accessibility and performance.
+- Reduced-motion support and lightweight transitions for accessibility and performance.
 - Project case studies with real source links and live demos where available.
 - Skills, experience, certificates (including IBM SkillsBuild Data Analytics with AI, 17 Aug–30 Sep 2026), contact links and downloadable résumé.
 - Rule-based FAQ assistant; no API key or external AI service required.

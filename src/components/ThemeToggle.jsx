@@ -3,9 +3,9 @@ import { Sun, Moon } from 'lucide-react'
 
 function getInitialTheme() {
   if (typeof window === 'undefined') return 'light'
-  const stored = window.localStorage.getItem('theme')
+  const stored = window.localStorage.getItem('portfolio-theme-clean')
   if (stored === 'light' || stored === 'dark') return stored
-  return 'dark'
+  return 'light'
 }
 
 export default function ThemeToggle({ className = '' }) {
@@ -13,7 +13,7 @@ export default function ThemeToggle({ className = '' }) {
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', theme === 'dark')
-    window.localStorage.setItem('theme', theme)
+    window.localStorage.setItem('portfolio-theme-clean', theme)
     window.dispatchEvent(new CustomEvent('portfolio-theme-change', { detail: theme }))
   }, [theme])
 

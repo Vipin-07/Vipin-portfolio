@@ -13,8 +13,8 @@ export default function CampusERP(){
   const role=roles[selected]
   return <motion.article id="campus-erp" className="erp-feature" initial={{opacity:0,y:18}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:.12}} transition={{duration:.55}}>
     <div className="erp-copy">
-      <div className="erp-label"><span/> FEATURED PROJECT · 01</div>
-      <h3>Campus ERP<span>Academic management, reimagined.</span></h3>
+      <div className="erp-label"><span/> FEATURED PROJECT</div>
+      <h3>Campus ERP<span>Academic management platform</span></h3>
       <p>A personal full-stack academic-management project built for evaluation at Sanskaram University. It brings student, faculty and administration workflows into one role-based portal.</p>
       <div className="erp-points">
         <div><ShieldCheck/><span><strong>Role-based access</strong><small>Authenticated, server-side authorization</small></span></div>
@@ -40,7 +40,7 @@ export default function CampusERP(){
           <div className="erp-flow"><span>React UI</span><ArrowRight size={15}/><span>Secure API</span><ArrowRight size={15}/><span>PostgreSQL</span></div>
         </div>
       </div>
-      <div className="erp-depth-layer"/>
+
     </div>
     <ERPArchitecture />
   </motion.article>

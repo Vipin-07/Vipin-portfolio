@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { ArrowUpRight, ExternalLink, FileSearch, LayoutGrid, Code2, BrainCircuit, BarChart3 } from 'lucide-react'
 import { projects } from '../data/portfolioData.js'
 import { asset } from '../lib/asset.js'
-import TiltCard from './TiltCard.jsx'
+
 
 const filters = [
   {name:'All projects', icon:LayoutGrid, ids:projects.map(p=>p.id)},
@@ -16,14 +16,14 @@ export default function ProjectGallery({ onCaseStudy }) {
  const [filter,setFilter]=useState(0)
  const visible=projects.filter(p=>filters[filter].ids.includes(p.id))
  return <div className="work-bento" aria-label="Project showcase">
-  <div className="work-bento-heading"><div><div className="section-eyebrow">PUBLIC PROJECTS / 02—05</div><h3>Explore the work.</h3><p>Original interface illustrations, technical decisions and source code.</p></div>
+  <div className="work-bento-heading"><div><div className="section-eyebrow">PUBLIC PROJECTS</div><h3>More projects</h3><p>Explore the technologies, case studies and repositories.</p></div>
    <div className="work-filter" aria-label="Filter projects">{filters.map(({name,icon:Icon},i)=><button key={name} aria-pressed={filter===i} onClick={()=>setFilter(i)}><Icon size={15}/>{name}</button>)}</div>
   </div>
   <div className={'work-bento-grid '+(visible.length===1?'single':'')} aria-live="polite">
-   <AnimatePresence initial={false} mode="popLayout">
-    {visible.map(p=><motion.div key={p.id} layout initial={{opacity:0,y:10}} animate={{opacity:1,y:0}} exit={{opacity:0,scale:.97}} transition={{duration:.25}} className="work-bento-item">
-     <TiltCard as="article" strength={7} className={`work-card ${colors[p.id]}`}>
-      <div className="work-card-head"><span className="work-card-number">0{projects.indexOf(p)+2}</span><span className="work-card-type">{p.flag}</span><span className="work-card-metric">{p.metric.value} <small>{p.metric.label}</small></span></div>
+   <AnimatePresence initial={false} mode="sync">
+    {visible.map(p=><motion.div key={p.id} initial={{opacity:0,y:5}} animate={{opacity:1,y:0}} exit={{opacity:0}} transition={{duration:.25}} className="work-bento-item">
+     <article className={`work-card ${colors[p.id]}`}>
+      <div className="work-card-head"><span className="work-card-type">{p.flag}</span><span className="work-card-metric">{p.metric.value} <small>{p.metric.label}</small></span></div>
       <button className="work-art" onClick={()=>onCaseStudy(p)} aria-label={'Open '+p.title+' case study'}><img src={asset(p.image)} alt={p.title+' illustrative interface'}/><span><FileSearch size={14}/> Explore case study</span></button>
       <div className="work-card-content">
        <h4>{p.title}</h4><p className="work-tagline">{p.subtitle}</p><p>{p.description}</p>
@@ -34,7 +34,7 @@ export default function ProjectGallery({ onCaseStudy }) {
         {p.liveUrl&&<a href={p.liveUrl} target="_blank" rel="noreferrer">Live demo <ExternalLink size={15}/></a>}
        </div>
       </div>
-     </TiltCard>
+     </article>
     </motion.div>)}
    </AnimatePresence>
   </div>
