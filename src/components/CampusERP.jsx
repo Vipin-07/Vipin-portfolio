@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import ERPArchitecture from './ERPArchitecture.jsx'
 import { motion } from 'framer-motion'
 import { GraduationCap, Users, ShieldCheck, CalendarCheck, BookOpen, ClipboardList, LockKeyhole, Database, ArrowRight, Server, LayoutDashboard, DoorOpen, Wallet, FileCheck, Mail } from 'lucide-react'
 
@@ -41,5 +42,6 @@ export default function CampusERP(){
       </div>
       <div className="erp-depth-layer"/>
     </div>
+    <ERPArchitecture />
   </motion.article>
 }

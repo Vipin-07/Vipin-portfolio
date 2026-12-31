@@ -16,11 +16,10 @@ export default function Contact() {
         >
           <Kicker>Contact</Kicker>
           <h2 className="font-display text-3xl md:text-4xl font-semibold text-ink mb-5">
-            Let's talk about your data.
+            Let’s build something useful.
           </h2>
           <p className="text-inkdim text-[15.5px] max-w-md mb-8">
-            Open to Data Analytics, AI/ML, and Software Engineering internships. I reply fast —
-            reach out below.
+            Open to Data Analytics, AI/ML, and Software Engineering internships. Reach out to discuss a project, internship or technical collaboration.
           </p>
 
           <div className="flex flex-wrap gap-2.5 mb-10">

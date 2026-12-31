@@ -26,13 +26,13 @@ export default function Experience() {
             <TiltCard
               as="button"
               key={e.id}
-              strength={5}
+              strength={8}
               onClick={() => (e.pdf ? window.open(asset(e.pdf), '_blank', 'noopener') : setActive(e))}
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: (i % 4) * 0.06 }}
-              className="group text-left glass rounded-2xl overflow-hidden flex flex-col hover:shadow-[0_30px_70px_-24px_rgba(31,138,133,0.28)] transition-shadow"
+              className="depth-card group text-left glass rounded-2xl overflow-hidden flex flex-col hover:shadow-[0_30px_70px_-24px_rgba(31,138,133,0.28)] transition-shadow"
             >
               <div className="relative aspect-[4/3] bg-paper overflow-hidden border-b border-paperline">
                 {e.pdf ? (
