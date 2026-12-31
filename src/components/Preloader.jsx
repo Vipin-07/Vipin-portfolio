@@ -17,7 +17,7 @@ export default function Preloader() {
     const t = setTimeout(() => {
       setShow(false)
       window.sessionStorage.setItem('intro-seen', '1')
-    }, 1400)
+    }, 650)
     return () => clearTimeout(t)
   }, [])
 

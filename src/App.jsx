@@ -28,9 +28,9 @@ export default function App() {
       <Navbar />
       <main id="main-content">
         <Hero />
+        <Projects />
         <About />
         <Skills />
-        <Projects />
         <Experience />
         <CTA />
         <Contact />

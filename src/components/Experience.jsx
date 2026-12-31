@@ -14,7 +14,7 @@ export default function Experience() {
       <div className="max-w-wrap mx-auto px-6 md:px-8">
         <Kicker>Experience &amp; Certifications</Kicker>
         <h2 className="font-display text-3xl md:text-4xl font-semibold text-ink mb-4 max-w-xl">
-          The credentials behind the claims.
+          Experience backed by credentials.
         </h2>
         <p className="text-inkdim text-[15px] mb-14 max-w-lg">
           {experience.length} entries, each dated and sourced — open any card to view the original

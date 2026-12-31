@@ -5,9 +5,9 @@ import { asset } from '../lib/asset.js'
 import ThemeToggle from './ThemeToggle.jsx'
 
 const LINKS = [
+  { href: '#projects', label: 'Projects' },
   { href: '#about', label: 'About' },
   { href: '#skills', label: 'Skills' },
-  { href: '#projects', label: 'Projects' },
   { href: '#experience', label: 'Experience' },
   { href: '#contact', label: 'Contact' },
 ]
@@ -55,7 +55,7 @@ export default function Navbar() {
       <nav className="max-w-wrap mx-auto px-6 md:px-8 h-16 flex items-center justify-between">
         <a href="#home" className="flex items-center gap-2.5 font-display text-lg font-semibold tracking-tight text-navy">
           <img src={asset(profile.avatar)} alt="" className="w-8 h-8 rounded-full object-cover border border-navy/15" />
-          Vipin<span className="text-amber">.</span>
+          <span className="nav-wordmark">VIPIN<span className="nav-wordmark-dot">.</span></span>
         </a>
         <div className="hidden lg:flex items-center gap-6 font-mono text-[13px] text-inkdim">
           {LINKS.map((l) => (
