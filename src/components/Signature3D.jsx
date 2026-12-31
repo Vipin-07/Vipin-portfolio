@@ -12,6 +12,11 @@ export default function Signature3D() {
       let renderer, scene
       const geometries = [], materials = [], textures = []
       try {
+        // Avoid loading the full WebGL engine on a browser without hardware support.
+        const probe = document.createElement('canvas');
+        const test = probe.getContext('webgl2', { failIfMajorPerformanceCaveat: false });
+        if (!test) return;
+        test.getExtension('WEBGL_lose_context')?.loseContext();
         const T = await import('three')
         if (cancelled) return
         renderer = new T.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'low-power' })
@@ -133,10 +138,17 @@ export default function Signature3D() {
     init()
     return()=>{cancelled=true;cleanup()}
   },[])
-  return <div className="signature-stage" aria-hidden="true">
+  const move = e => {
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const r=e.currentTarget.getBoundingClientRect()
+    e.currentTarget.style.setProperty('--signature-rx', ((e.clientY-r.top)/r.height-.5)*-28+'deg')
+    e.currentTarget.style.setProperty('--signature-ry', ((e.clientX-r.left)/r.width-.5)*34+'deg')
+  }
+  const leave=e=>{e.currentTarget.style.removeProperty('--signature-rx');e.currentTarget.style.removeProperty('--signature-ry')}
+  return <div className="signature-stage" aria-hidden="true" onPointerMove={move} onPointerLeave={leave}>
     <div className="signature-light"/>
-    <div className="signature-fallback" style={{opacity:ready?0:1}}><span>VB</span></div>
+    <div className="signature-fallback" style={{opacity:ready?0:1}}><div className="signature-css-float"><div className="signature-css-object">{Array.from({length:18},(_,i)=><span key={i} className="signature-depth" style={{transform:'translateZ('+(-i*1.8)+'px)',color:'hsl(215 35% '+(43-i*.8)+'%)'}}>VB</span>)}<span className="signature-metal-face">VB</span></div></div><div className="signature-css-spark spark-a"/><div className="signature-css-spark spark-b"/></div>
     <div ref={mount} className={`signature-render ${ready?'is-ready':''}`}/>
-    <div className="signature-note"><span>01 · PERSONAL SIGNATURE</span><span>CURSOR RESPONSIVE / 3D</span></div>
+    <div className="signature-note"><span>01 · PERSONAL SIGNATURE</span><span>{ready ? 'REALTIME WEBGL / 3D' : 'CURSOR RESPONSIVE / CSS 3D'}</span></div>
   </div>
 }

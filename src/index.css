@@ -280,3 +280,21 @@ body{background-image:radial-gradient(ellipse at 85% 2%,rgb(var(--c-teal)/.04),t
 @media(prefers-reduced-motion:reduce){.cinema-scroll>span{animation:none!important}.cinema-primary,.cinema-secondary{transform:none!important}}
 .cinema-nav.at-top .cinema-mobile-menu{background:rgb(var(--c-paper));color:rgb(var(--c-ink))}
 .cinema-nav.at-top .cinema-mobile-menu a,.cinema-nav.at-top .cinema-mobile-menu button,.cinema-nav.at-top .cinema-mobile-menu .text-inkdim{color:rgb(var(--c-inkdim))}
+/* Hardware-independent 3D signature: stacked text planes are genuine CSS
+   depth, with a separate pointer transform and continuous idle motion. */
+.signature-fallback{perspective:920px;isolation:isolate}
+.signature-fallback:before{animation:signature-ring-one 12s linear infinite;box-shadow:0 0 23px #f1cb9c36}
+.signature-fallback:after{animation:signature-ring-two 16s linear infinite}
+.signature-css-float{position:absolute;inset:0;display:grid;place-items:center;transform-style:preserve-3d;animation:signature-levitate 5s ease-in-out infinite;z-index:1}
+.signature-css-object{position:relative;width:max-content;transform-style:preserve-3d;transform:rotateX(calc(8deg + var(--signature-rx,0deg))) rotateY(calc(-17deg + var(--signature-ry,0deg))) rotateZ(-3deg);transition:transform .15s ease-out}
+.signature-css-object>span{display:block;font:850 clamp(110px,17vw,258px)/.83 system-ui,sans-serif;letter-spacing:-.15em;padding-right:.15em;white-space:nowrap}
+.signature-css-object .signature-depth{position:absolute;left:0;top:0;backface-visibility:hidden;opacity:.99}
+.signature-metal-face{position:relative;background:linear-gradient(155deg,#f5f8fd 6%,#abc4e5 39%,#7191b9 50%,#e1e8ef 70%,#e3b880 95%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;transform:translateZ(2px);filter:drop-shadow(0 0 1px #ebf1fe);text-shadow:none}
+.signature-css-spark{position:absolute;width:7px;height:7px;border-radius:50%;background:#ffe0af;box-shadow:0 0 15px #ebbd7e;z-index:2;pointer-events:none}
+.spark-a{top:20%;left:17%;animation:signature-spark 4s ease-in-out infinite}
+.spark-b{right:13%;bottom:22%;animation:signature-spark 4s ease-in-out -2s infinite;background:#9dc6fc;box-shadow:0 0 15px #a2ccfb}
+@keyframes signature-levitate{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+@keyframes signature-ring-one{0%{transform:rotateX(52deg) rotateZ(-26deg)}50%{transform:rotateX(49deg) rotateZ(154deg)}100%{transform:rotateX(52deg) rotateZ(334deg)}}
+@keyframes signature-ring-two{0%{transform:rotateY(48deg) rotateZ(36deg)}50%{transform:rotateY(44deg) rotateZ(216deg)}100%{transform:rotateY(48deg) rotateZ(396deg)}}
+@keyframes signature-spark{0%,100%{opacity:.45;transform:translateY(0)}50%{opacity:1;transform:translateY(-9px)}}
+@media(prefers-reduced-motion:reduce){.signature-css-object{transform:rotateX(8deg) rotateY(-12deg)}.signature-css-float,.signature-fallback:before,.signature-fallback:after,.signature-css-spark{animation:none!important}}
