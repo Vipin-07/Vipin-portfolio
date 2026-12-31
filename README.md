@@ -2,7 +2,7 @@
 
 # Vipin Bhardwaj · Developer Portfolio
 
-A futuristic bento-style, responsive developer portfolio showcasing full-stack engineering, AI/ML and data analytics projects.
+A cinematic, responsive developer portfolio showcasing full-stack engineering, AI/ML and data analytics projects.
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
@@ -14,7 +14,9 @@ A futuristic bento-style, responsive developer portfolio showcasing full-stack e
 
 ## Highlights
 
-- Perspective-projected 3D hero with pointer-responsive orbit animation, depth cards, and light/dark themes.
+- Bespoke extruded 3D VB monogram with real-time lighting, cursor-responsive movement and a lightweight fallback.
+- Cinematic one-time entrance and full-screen editorial hero, with reduced-motion support.
+- Depth cards and light/dark themes.
 - Custom illustrated project artwork in a filterable, multi-card 3D project gallery; featured work appears before the personal bio.
 - Expandable four-layer ERP architecture walkthrough (client, access, backend and database).
 - Interactive Campus ERP workflow preview: switch between student, faculty and administration workspaces without accessing live academic data.
