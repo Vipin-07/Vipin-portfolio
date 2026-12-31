@@ -23,9 +23,5 @@ const erpSource = fs.readFileSync(new URL('../src/components/CampusERP.jsx', imp
 assert.match(erpSource, /NO LIVE DATA/);
 assert.match(erpSource, /Private repository/);
 assert.ok(!/onrender\.com|\/api\//.test(erpSource), 'ERP preview never points to a private implementation or live endpoint');
-assert.ok(fs.existsSync(new URL('../src/components/Signature3D.jsx', import.meta.url)), '3D signature scene exists');
-const sceneSource = fs.readFileSync(new URL('../src/components/Signature3D.jsx', import.meta.url), 'utf8');
-assert.match(sceneSource, /ExtrudeGeometry/);
-assert.match(sceneSource, /prefers-reduced-motion/);
-assert.ok(fs.readdirSync(new URL('assets/', dist)).some(name => name.startsWith('three.module-') && name.endsWith('.js')), 'lazy 3D renderer is included');
+assert.ok(!fs.readdirSync(new URL('assets/', dist)).some(name => name.startsWith('three.module-')), 'minimal layout omits the WebGL bundle');
 console.log('Production base path, built bundles, public assets and project URLs passed.');

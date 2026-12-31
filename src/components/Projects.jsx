@@ -16,7 +16,7 @@ export default function Projects() {
   }, [])
 
   return (
-    <section id="projects" className="py-24 md:py-32 border-t border-paperline">
+    <section id="projects" className="section-standard">
       <div className="max-w-wrap mx-auto px-6 md:px-8">
         <motion.div
           initial={{ opacity: 0, y: 14 }}
@@ -25,11 +25,11 @@ export default function Projects() {
           transition={{ duration: 0.5 }}
         >
           <Kicker>Projects</Kicker>
-          <h2 className="font-display text-3xl md:text-4xl font-semibold text-ink mb-4 max-w-xl">
-            Selected work. Real engineering.
+          <h2 className="section-heading">
+            Selected projects
           </h2>
-          <p className="text-inkdim text-[15px] mb-14 max-w-lg">
-            Five projects across academic software, learning tools, AI, data analytics and computer vision. Select a project to explore the problem, approach and result.
+          <p className="section-description">
+            Five projects across software engineering, AI and data analytics. Explore the details, technologies and public source code.
           </p>
         </motion.div>
 
@@ -52,7 +52,7 @@ export default function Projects() {
               exit={{ opacity: 0, scale: 0.95, y: 12 }}
               transition={{ duration: 0.25 }}
               role="dialog" aria-modal="true" aria-label={active.title + " case study"}
-              className="glass rounded-2xl max-w-xl w-full max-h-[85vh] overflow-y-auto p-8 md:p-10"
+              className="glass rounded-xl max-w-xl w-full max-h-[85vh] overflow-y-auto p-8 md:p-10"
               onClick={(e) => e.stopPropagation()}
             >
               <div className="flex items-start justify-between gap-4 mb-6">

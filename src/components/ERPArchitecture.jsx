@@ -11,7 +11,7 @@ export default function ERPArchitecture(){
  const [selected,setSelected]=useState(0)
  const stage=stages[selected]
  return <div className="erp-architecture">
-  <div className="architecture-head"><span><LockKeyhole size={15}/> ENGINEERING WALKTHROUGH</span><strong>From a request to a protected record.</strong></div>
+  <div className="architecture-head"><span><LockKeyhole size={15}/> SYSTEM ARCHITECTURE</span><strong>How the platform works</strong></div>
   <div className="architecture-track" aria-label="Explore each architecture layer">
     {stages.map((s,i)=><div key={s.title} className="architecture-step"><button aria-pressed={i===selected} onClick={()=>setSelected(i)}><s.icon size={23}/><strong>{s.title}</strong><small>{s.tech}</small></button>{i<stages.length-1&&<ChevronRight aria-hidden="true" size={17}/>}</div>)}
   </div>

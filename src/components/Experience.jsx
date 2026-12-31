@@ -4,35 +4,33 @@ import { X, FileText, Award, ExternalLink } from 'lucide-react'
 import { experience } from '../data/portfolioData.js'
 import { asset } from '../lib/asset.js'
 import Kicker from './Kicker.jsx'
-import TiltCard from './TiltCard.jsx'
+
 
 export default function Experience() {
   const [active, setActive] = useState(null)
 
   return (
-    <section id="experience" className="py-24 md:py-32 border-t border-paperline bg-[radial-gradient(ellipse_at_top_left,rgb(var(--c-coral)/0.04),transparent_55%)]">
+    <section id="experience" className="section-standard">
       <div className="max-w-wrap mx-auto px-6 md:px-8">
         <Kicker>Experience &amp; Certifications</Kicker>
-        <h2 className="font-display text-3xl md:text-4xl font-semibold text-ink mb-4 max-w-xl">
-          Experience backed by credentials.
+        <h2 className="section-heading">
+          Experience and certifications
         </h2>
-        <p className="text-inkdim text-[15px] mb-14 max-w-lg">
+        <p className="section-description">
           {experience.length} entries, each dated and sourced — open any card to view the original
           certificate or offer letter.
         </p>
 
         <div className="grid sm:grid-cols-2 xl:grid-cols-4 gap-6">
           {experience.map((e, i) => (
-            <TiltCard
-              as="button"
+            <motion.button
               key={e.id}
-              strength={8}
               onClick={() => (e.pdf ? window.open(asset(e.pdf), '_blank', 'noopener') : setActive(e))}
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: (i % 4) * 0.06 }}
-              className="depth-card group text-left glass rounded-2xl overflow-hidden flex flex-col hover:shadow-[0_30px_70px_-24px_rgba(31,138,133,0.28)] transition-shadow"
+              className="depth-card group text-left glass rounded-2xl overflow-hidden flex flex-col hover:border-teal/40 transition-colors"
             >
               <div className="relative aspect-[4/3] bg-paper overflow-hidden border-b border-paperline">
                 {e.pdf ? (
@@ -46,7 +44,7 @@ export default function Experience() {
                     alt={e.title}
                     loading="lazy"
                     decoding="async"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover "
                   />
                 )}
                 <span className="absolute top-3 left-3 font-mono text-[10px] bg-navy/90 text-white px-2 py-1 rounded-md backdrop-blur-sm">
@@ -61,7 +59,7 @@ export default function Experience() {
                 <h3 className="font-medium text-ink text-[14.5px] leading-snug mb-1">{e.title}</h3>
                 <p className="font-mono text-[11.5px] text-teal">{e.issuer}</p>
               </div>
-            </TiltCard>
+            </motion.button>
           ))}
         </div>
       </div>
