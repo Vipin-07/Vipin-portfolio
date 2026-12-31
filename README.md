@@ -2,7 +2,7 @@
 
 # Vipin Bhardwaj · Developer Portfolio
 
-A responsive portfolio showcasing software engineering, AI/ML and data analytics projects.
+An immersive, responsive developer portfolio showcasing full-stack engineering, AI/ML and data analytics projects.
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
@@ -14,7 +14,9 @@ A responsive portfolio showcasing software engineering, AI/ML and data analytics
 
 ## Highlights
 
-- Mobile-friendly React interface with light and dark themes.
+- Perspective-projected 3D hero with pointer-responsive orbit animation, depth cards, and light/dark themes.
+- Interactive Campus ERP workflow preview: switch between student, faculty and administration workspaces without accessing live academic data.
+- Reduced-motion support and offscreen animation pausing for accessibility and performance.
 - Project case studies with real source links and live demos where available.
 - Skills, experience, certificates (including IBM SkillsBuild Data Analytics with AI, 17 Aug–30 Sep 2026), contact links and downloadable résumé.
 - Rule-based FAQ assistant; no API key or external AI service required.
@@ -24,6 +26,7 @@ A responsive portfolio showcasing software engineering, AI/ML and data analytics
 
 | Project | Focus |
 | --- | --- |
+| Campus ERP (private project) | Role-based academic management, coursework and HOD gate-pass workflow |
 | [AlgoVerse](https://github.com/Vipin-07/AlgoVerse) | Interactive DSA learning with courses and quiz feedback |
 | [Aria](https://github.com/Vipin-07/ai-voice-sales-bot) | Bilingual voice and text assistant prototype |
 | [Supermarket Sales Analysis](https://github.com/Vipin-07/Supermarket-Sales-Analysis) | Analysis and segmentation using synthetic sales data |
@@ -63,7 +66,7 @@ Vipin-portfolio/
 └── README.md
 ```
 
-The central file `src/data/portfolioData.js` holds profile details, skills, projects and experience. Replace it with your own facts and assets when customizing a fork.
+The central file `src/data/portfolioData.js` holds profile details, skills, public projects and experience. `CampusERP.jsx` presents a conceptual workflow illustration only: the university ERP is private and its real records, credentials, source and backend are not distributed here. Replace it with your own facts and assets when customizing a fork.
 
 ## Build and verify
 

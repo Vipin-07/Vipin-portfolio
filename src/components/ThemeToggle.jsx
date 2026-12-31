@@ -14,7 +14,14 @@ export default function ThemeToggle({ className = '' }) {
   useEffect(() => {
     document.documentElement.classList.toggle('dark', theme === 'dark')
     window.localStorage.setItem('theme', theme)
+    window.dispatchEvent(new CustomEvent('portfolio-theme-change', { detail: theme }))
   }, [theme])
+
+  useEffect(() => {
+    const sync = (event) => setTheme(event.detail)
+    window.addEventListener('portfolio-theme-change', sync)
+    return () => window.removeEventListener('portfolio-theme-change', sync)
+  }, [])
 
   return (
     <button

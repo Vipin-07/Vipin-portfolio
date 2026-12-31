@@ -19,4 +19,9 @@ for (const asset of [profile.avatar, profile.resume, ...projects.map(p => p.imag
 assert.equal(projects.length, 4);
 for (const project of projects) assert.match(project.repoUrl, /^https:\/\/github\.com\/Vipin-07\//);
 assert.ok(!projects.some(project => JSON.stringify(project).includes('95%')), 'unverified validation metric removed');
+const erpSource = fs.readFileSync(new URL('../src/components/CampusERP.jsx', import.meta.url), 'utf8');
+assert.match(erpSource, /NO LIVE DATA/);
+assert.match(erpSource, /Private repository/);
+assert.ok(!/onrender\.com|\/api\//.test(erpSource), 'ERP preview never points to a private implementation or live endpoint');
+assert.ok(fs.existsSync(new URL('../src/components/OrbitScene.jsx', import.meta.url)), '3D scene exists');
 console.log('Production base path, built bundles, public assets and project URLs passed.');

@@ -1,3 +1,4 @@
+import { MotionConfig } from 'framer-motion'
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
 import About from './components/About.jsx'
@@ -16,7 +17,7 @@ import BackToTop from './components/BackToTop.jsx'
 
 export default function App() {
   return (
-    <div className="min-h-screen">
+    <MotionConfig reducedMotion="user"><div className="min-h-screen">
       <a href="#main-content" className="skip-link">
         Skip to content
       </a>
@@ -37,6 +38,6 @@ export default function App() {
       <Footer />
       <AIAssistant />
       <BackToTop />
-    </div>
+    </div></MotionConfig>
   )
 }

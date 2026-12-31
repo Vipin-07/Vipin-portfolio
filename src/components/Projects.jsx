@@ -5,6 +5,7 @@ import { projects, profile } from '../data/portfolioData.js'
 import { asset } from '../lib/asset.js'
 import Kicker from './Kicker.jsx'
 import TiltCard from './TiltCard.jsx'
+import CampusERP from './CampusERP.jsx'
 
 export default function Projects() {
   const [active, setActive] = useState(null)
@@ -20,25 +21,26 @@ export default function Projects() {
         >
           <Kicker>Projects</Kicker>
           <h2 className="font-display text-3xl md:text-4xl font-semibold text-ink mb-4 max-w-xl">
-            Selected projects, with code you can explore.
+            Selected work, built to solve real problems.
           </h2>
           <p className="text-inkdim text-[15px] mb-14 max-w-lg">
-            Four public projects across learning tools, AI interfaces, data analysis and computer vision. Open a case study for the full
+            An academic ERP case study and four public projects across learning tools, AI interfaces, data analysis and computer vision. Explore the
             problem → approach → result breakdown.
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <CampusERP />
+        <div className="project-grid grid md:grid-cols-2 gap-6">
           {projects.map((p, i) => (
             <TiltCard
               as="article"
               key={p.id}
-              strength={4}
+              strength={11}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.55, delay: (i % 2) * 0.08 }}
-              className="group glass rounded-2xl overflow-hidden flex flex-col hover:shadow-[0_30px_70px_-24px_rgb(var(--c-teal)/0.3)] transition-shadow"
+              className="depth-card group glass rounded-2xl overflow-hidden flex flex-col hover:shadow-[0_30px_70px_-24px_rgb(var(--c-teal)/0.3)] transition-shadow"
             >
               <div className="relative aspect-[16/9] bg-paper overflow-hidden">
                 <img
@@ -87,14 +89,14 @@ export default function Projects() {
                   ))}
                 </div>
 
-                <div className="flex items-center justify-between gap-4">
+                <div className="flex flex-wrap items-center justify-between gap-4">
                   <button
                     onClick={() => setActive(p)}
                     className="inline-flex items-center gap-1.5 font-mono text-[13px] text-navy hover:text-amber transition-colors"
                   >
                     Case study <FileSearch size={14} />
                   </button>
-                  <div className="flex items-center gap-4">
+                  <div className="flex flex-wrap items-center gap-4">
                     {p.liveUrl && (
                       <a
                         href={p.liveUrl}
