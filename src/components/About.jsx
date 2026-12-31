@@ -43,7 +43,7 @@ export default function About() {
           transition={{ duration: 0.6 }}
           className="font-display text-3xl md:text-4xl font-semibold text-ink mb-14 max-w-xl"
         >
-          Evidence over assumptions.
+          A builder who learns by doing.
         </motion.h2>
 
         <div className="grid md:grid-cols-[1.3fr_0.9fr] gap-6 items-start">

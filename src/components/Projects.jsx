@@ -26,11 +26,10 @@ export default function Projects() {
         >
           <Kicker>Projects</Kicker>
           <h2 className="font-display text-3xl md:text-4xl font-semibold text-ink mb-4 max-w-xl">
-            Selected work, built to solve real problems.
+            Selected work. Real engineering.
           </h2>
           <p className="text-inkdim text-[15px] mb-14 max-w-lg">
-            An academic ERP case study and four public projects across learning tools, AI interfaces, data analysis and computer vision. Explore the
-            problem → approach → result breakdown.
+            Five projects across academic software, learning tools, AI, data analytics and computer vision. Select a project to explore the problem, approach and result.
           </p>
         </motion.div>
 

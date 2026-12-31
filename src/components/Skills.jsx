@@ -38,7 +38,7 @@ export default function Skills() {
         >
           <Kicker>Skills</Kicker>
           <h2 className="font-display text-3xl md:text-4xl font-semibold text-ink mb-4 max-w-xl">
-            The toolkit behind the pipeline.
+            A practical engineering toolkit.
           </h2>
           <p className="text-inkdim text-[15px] mb-14 max-w-lg">
             A toolkit shaped by coursework, internships and practical projects, linked
