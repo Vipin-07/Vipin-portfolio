@@ -40,21 +40,13 @@ export default function Navbar() {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all ${
-        scrolled ? 'nav-surface nav-scrolled' : 'nav-surface'
+        scrolled ? 'cinema-nav nav-scrolled' : 'cinema-nav at-top'
       }`}
     >
-      {/* thin status strip — extra info density, doubles as a live-link teaser */}
-      <div className="hidden md:flex items-center justify-center gap-2 bg-navy text-white/80 text-[11px] font-mono py-1.5">
-        <span className="w-1.5 h-1.5 rounded-full bg-teal animate-pulse" />
-        Open to Data Analytics & AI/ML internships ·
-        <a href={profile.algoverse} target="_blank" rel="noreferrer" className="text-amber hover:text-white transition-colors inline-flex items-center gap-1">
-          AlgoVerse is live <ExternalLink size={11} />
-        </a>
-      </div>
 
-      <nav className="max-w-wrap mx-auto px-6 md:px-8 h-16 flex items-center justify-between">
+      <nav className="max-w-wrap mx-auto px-6 md:px-8 h-[74px] flex items-center justify-between">
         <a href="#home" className="flex items-center gap-2.5 font-display text-lg font-semibold tracking-tight text-navy">
-          <img src={asset(profile.avatar)} alt="" className="w-8 h-8 rounded-full object-cover border border-navy/15" />
+          <span className="nav-monogram" aria-hidden="true">VB</span>
           <span className="nav-wordmark">VIPIN<span className="nav-wordmark-dot">.</span></span>
         </a>
         <div className="hidden lg:flex items-center gap-6 font-mono text-[13px] text-inkdim">
@@ -112,7 +104,7 @@ export default function Navbar() {
         </button>
       </nav>
       {open && (
-        <div className="lg:hidden bg-paper border-t border-paperline px-6 py-4 flex flex-col gap-1 font-mono text-sm">
+        <div className="cinema-mobile-menu lg:hidden bg-paper border-t border-paperline px-6 py-4 flex flex-col gap-1 font-mono text-sm">
           {LINKS.map((l) => (
             <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="py-3 border-b border-paperline text-inkdim">
               {l.label}
