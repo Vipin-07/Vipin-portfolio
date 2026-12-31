@@ -15,6 +15,8 @@ An immersive, responsive developer portfolio showcasing full-stack engineering, 
 ## Highlights
 
 - Perspective-projected 3D hero with pointer-responsive orbit animation, depth cards, and light/dark themes.
+- Custom illustrated project artwork and an interactive 3D project gallery with keyboard-accessible navigation.
+- Expandable four-layer ERP architecture walkthrough (client, access, backend and database).
 - Interactive Campus ERP workflow preview: switch between student, faculty and administration workspaces without accessing live academic data.
 - Reduced-motion support and offscreen animation pausing for accessibility and performance.
 - Project case studies with real source links and live demos where available.
