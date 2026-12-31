@@ -40,7 +40,7 @@ export default function Navbar() {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all ${
-        scrolled ? 'bg-white/55 backdrop-blur-xl border-b border-white/40 shadow-[0_8px_30px_-20px_rgba(16,24,32,0.2)]' : 'bg-transparent'
+        scrolled ? 'nav-surface nav-scrolled' : 'nav-surface'
       }`}
     >
       {/* thin status strip — extra info density, doubles as a live-link teaser */}
@@ -57,7 +57,7 @@ export default function Navbar() {
           <img src={asset(profile.avatar)} alt="" className="w-8 h-8 rounded-full object-cover border border-navy/15" />
           Vipin<span className="text-amber">.</span>
         </a>
-        <div className="hidden md:flex items-center gap-8 font-mono text-[13px] text-inkdim">
+        <div className="hidden lg:flex items-center gap-6 font-mono text-[13px] text-inkdim">
           {LINKS.map((l) => (
             <a
               key={l.href}
@@ -73,7 +73,7 @@ export default function Navbar() {
             </a>
           ))}
         </div>
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden lg:flex items-center gap-3">
           <a
             href={profile.github}
             target="_blank"
@@ -104,15 +104,15 @@ export default function Navbar() {
           </a>
         </div>
         <button
-          className="md:hidden text-navy"
-          aria-label="Toggle menu"
+          className="lg:hidden text-navy"
+          aria-label="Toggle menu" aria-expanded={open}
           onClick={() => setOpen((o) => !o)}
         >
           {open ? <X size={22} /> : <Menu size={22} />}
         </button>
       </nav>
       {open && (
-        <div className="md:hidden bg-paper border-t border-paperline px-6 py-4 flex flex-col gap-1 font-mono text-sm">
+        <div className="lg:hidden bg-paper border-t border-paperline px-6 py-4 flex flex-col gap-1 font-mono text-sm">
           {LINKS.map((l) => (
             <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="py-3 border-b border-paperline text-inkdim">
               {l.label}

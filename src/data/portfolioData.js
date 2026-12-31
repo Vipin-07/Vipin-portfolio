@@ -26,11 +26,12 @@ export const profile = {
 }
 
 export const summary =
-  "Computer Science (AI) undergraduate building practical software across data analytics, machine learning and web development. My public projects include a DSA learning platform, a voice-assistant prototype, a synthetic-data sales analysis and an image classifier. I am strengthening Python, Java, JavaScript and SQL fundamentals while seeking an internship."
+  "Computer Science (AI) undergraduate building practical software across data analytics, machine learning and web development. My work spans a role-based Campus ERP, an interactive DSA platform, a bilingual voice-assistant prototype, synthetic-data sales analysis and a CNN experiment. I am strengthening Python, Java, JavaScript and SQL while seeking an internship."
 
 export const currentlyList = [
   { icon: 'grad', text: 'Studying B.Tech CSE (AI) at Sanskaram University' },
   { icon: 'laptop', text: 'Completed a Web Development internship at Codomax Digital Solutions' },
+  { icon: 'laptop', text: 'Developed Campus ERP for university evaluation, with student, faculty and admin workspaces' },
   { icon: 'rocket', text: 'Building & maintaining AlgoVerse, live on Vercel' },
   { icon: 'award', text: 'Completed the IBM SkillsBuild Data Analytics with AI Internship (Aug–Sep 2026)' },
   { icon: 'target', text: 'Actively seeking Data Analytics, AI/ML, and Software Engineering internships' },
@@ -39,7 +40,7 @@ export const currentlyList = [
 export const stats = [
   { value: 1000, suffix: '', label: 'synthetic sales records analyzed' },
   { value: 8, suffix: '', label: 'credentials and programmes' },
-  { value: 4, suffix: '', label: 'public projects showcased' },
+  { value: 5, suffix: '', label: 'featured projects' },
   { value: 2028, suffix: '', label: 'expected graduation' },
 ]
 
@@ -91,6 +92,11 @@ export const skillGroups = [
       { name: 'GitHub', icon: 'github' },
       { name: 'VS Code', icon: 'vscode' },
     ],
+  },
+  {
+    title: 'Full-stack & Cloud',
+    blurb: 'Applied in Campus ERP: role-based academic workflows, a Java backend, relational database and cloud deployment.',
+    items: [{ name: 'Java', icon: 'oop' }, { name: 'Spring Boot', icon: 'server' }, { name: 'React', icon: 'react' }, { name: 'PostgreSQL', icon: 'sql' }, { name: 'REST APIs', icon: 'network' }, { name: 'Docker', icon: 'box' }, { name: 'Role-based access', icon: 'clean' }],
   },
   {
     title: 'Web & Product',
@@ -261,6 +267,7 @@ export const achievements = []
 // Rule-based FAQ assistant — no external API key needed, works the moment
 // this is deployed to GitHub Pages.
 export const faq = [
+  { k: ['erp', 'gate pass', 'campus'], a: 'Campus ERP is a private full-stack academic-management project for Sanskaram University evaluation. It includes role-based student, faculty and admin workspaces, academic modules and HOD gate-pass approvals. See the featured project for an illustrative workflow preview; contact Vipin for a walkthrough.' },
   { k: ['skill', 'stack', 'tech', 'language', 'tool'], a: "Vipin's core stack: Python (Pandas, NumPy, Matplotlib), SQL, TensorFlow/Keras, and statistical analysis for EDA and model evaluation. Full breakdown in the Skills section." },
   { k: ['cnn', 'classifier', 'cat vs dog', 'computer vision', 'vision', 'accuracy'], a: 'The CNN project includes preprocessing, TensorFlow/Keras training, saved curves and custom-image prediction, with a verified synthetic smoke test. Real cat/dog accuracy is not claimed without an independent test set.' },
   { k: ['algoverse'], a: 'AlgoVerse is a live DSA learning prototype at https://algoverseweb.xyz/ with course lessons, exercises, quizzes and optional study assistance.' },

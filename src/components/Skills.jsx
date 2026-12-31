@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import {
   SiPython, SiPandas, SiNumpy, SiTensorflow, SiKeras, SiScikitlearn,
-  SiGit, SiGithub, SiHtml5, SiCss, SiJavascript, SiNodedotjs, SiVercel,
+  SiReact, SiSpringboot, SiGit, SiGithub, SiHtml5, SiCss, SiJavascript, SiNodedotjs, SiVercel,
 } from 'react-icons/si'
 import {
   Database, Sigma, ShieldCheck, SearchCheck, Brain, Sparkles, Gauge,
@@ -10,6 +10,7 @@ import {
 } from 'lucide-react'
 import { skillGroups } from '../data/portfolioData.js'
 import Kicker from './Kicker.jsx'
+import TiltCard from './TiltCard.jsx'
 
 // Real brand logos where one exists; a clean generic icon for conceptual
 // skills that don't have (or don't need) a vendor mark.
@@ -22,7 +23,7 @@ const ICONS = {
   dsa: Binary, oop: Box, dbms: Database, os: Cpu, network: Network,
   git: SiGit, github: SiGithub, vscode: Code2,
   html: SiHtml5, css: SiCss, javascript: SiJavascript, nodejs: SiNodedotjs,
-  ui: Smartphone, pricing: CreditCard, vercel: SiVercel,
+  react: SiReact, server: SiSpringboot, box: Box, ui: Smartphone, pricing: CreditCard, vercel: SiVercel,
 }
 
 export default function Skills() {
@@ -47,13 +48,14 @@ export default function Skills() {
 
         <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
           {skillGroups.map((group, i) => (
-            <motion.div
+            <TiltCard
+              strength={7}
               key={group.title}
               initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.08 }}
-              className="glass rounded-2xl p-7 hover:shadow-[0_30px_70px_-24px_rgba(232,163,61,0.2)] transition-shadow"
+              className="depth-card glass rounded-2xl p-7 hover:shadow-[0_30px_70px_-24px_rgba(232,163,61,0.2)] transition-shadow"
             >
               <h3 className="font-mono text-[12.5px] uppercase tracking-wide text-navy mb-2">
                 {group.title}
@@ -73,7 +75,7 @@ export default function Skills() {
                   )
                 })}
               </div>
-            </motion.div>
+            </TiltCard>
           ))}
         </div>
       </div>
